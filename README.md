@@ -1,4 +1,4 @@
-<a href="https://portfolio-abderahmanes-projects.vercel.app"><img src="assets/banner.svg" width="100%" alt="Abderrahmane Tayeb Boudjema. Machine learning enthusiast and full-stack developer, computer science student at ESI, Algeria. Open to internships. 1st at the SynapseON Datathon, Track B; 2nd at Zindi and at the ODYSSEA Datathon."></a>
+<a href="https://portfolio-abderahmanes-projects.vercel.app"><img src="assets/banner.svg" width="100%" alt="Abderrahmane Tayeb Boudjema. Machine learning enthusiast and full-stack developer, computer science student at ESI, Algeria. Open to internships. 1st at the SynapseON Datathon, Track B; 2nd at the EXAI Datathon, at Zindi and at the ODYSSEA Datathon."></a>
 
 <p align="center">
   <a href="https://portfolio-abderahmanes-projects.vercel.app"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio"></a>
@@ -19,7 +19,7 @@ Open to internships, research collaborations and freelance projects.
 </p>
 
 <p align="center">
-  <img src="assets/results.svg" width="400" alt="Podium finishes in 2026. 1st, SynapseON Datathon: Track B winner with team Attention, IEEE AESS, October. 2nd, Zindi Financial Stress Prediction Challenge: 0.7357 on the private leaderboard, September. 2nd, ODYSSEA Datathon: team MVP on three Kaggle challenges, Skill &amp; Tell, October. 3rd, Mini Online Datathon: Club Scientifique de l’ESI, May.">
+  <img src="assets/results.svg" width="400" alt="Podium finishes in 2026. 2nd, EXAI Datathon: three challenges with team Blackwater, Institut Algérien du Pétrole, December. 1st, SynapseON Datathon: Track B winner with team Attention, IEEE AESS, October. 2nd, Zindi Financial Stress Prediction Challenge: 0.7357 on the private leaderboard, September. 2nd, ODYSSEA Datathon: team MVP on three Kaggle challenges, Skill &amp; Tell, October. 3rd, Mini Online Datathon: Club Scientifique de l’ESI, May.">
   <img src="assets/toolkit.svg" width="400" alt="My toolkit, drawn as a radar scope. Centre, machine learning: PyTorch, Hugging Face, TensorFlow, scikit-learn, LightGBM, pandas, NumPy, SciPy. Middle ring, web and mobile: Next.js, React, React Native, Node.js, Express, Django, FastAPI. Outer ring, languages and tools: Python, TypeScript, JavaScript, C, PostgreSQL, MySQL, MongoDB, Docker, Figma.">
 </p>
 
